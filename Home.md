@@ -14,9 +14,9 @@ There are 2 basic directions of intelligent test automation:
 1. ******Image-based****** visual test automation: utilizes image analyses and object access by object coordinates (i.e. XY pointer coordinates on the screen), without digesting content of a test subject (DOM, Xpath, etc.)
 2. ******Data-based****** test automation: utilizes access of test subject objects by programatic object references, such as ObjectID, Object Name, AutomationID, xPath, DOM etc.
 ## High-level logic
-![High-level logic](https://github.com/pkebets/ai/blob/master/wiki/AI-Test-Conceptual-Flow-2.png)
+![High-level logic](https://github.com/pkebets/ai-p/blob/master/wiki/AI-Test-Conceptual-Flow-2.png)
 ## AI Test - conceptual design
-![AI Test - conceptual design](https://github.com/pkebets/ai/blob/master/wiki/AI_Test_Conceptual_Design-2.png)
+![AI Test - conceptual design](https://github.com/pkebets/ai-p/blob/master/wiki/AI_Test_Conceptual_Design-2.png)
 
 ## Image processing flow
 1. capture image
@@ -50,22 +50,22 @@ There are 2 basic directions of intelligent test automation:
 
 **WebPage**
 
-![](https://github.com/pkebets/ai/blob/master/wiki/Screenshot_AI_object_recon.jpg)
+![](https://github.com/pkebets/ai-p/blob/master/wiki/Screenshot_AI_object_recon.jpg)
 
 **xBox One**
 
-![xBox screenshot](https://github.com/pkebets/ai/blob/master/wiki/xBox_Screenshot2_MLB.jpg)
+![xBox screenshot](https://github.com/pkebets/ai-p/blob/master/wiki/xBox_Screenshot2_MLB.jpg)
 
 ## Screen Objects reference - FindBy (XY) 
 A unified test subject definition will have multiple references to the same object: XY coordinates (different, by screen resolution) and programatic (ObjectID, Object Name, AutomationID, xPath).
-Object coordinates shall be correlated to the screen size on which they were identified. Use screen size "ID" based on the standard [screen size definitions](https://github.com/pkebets/ai/wiki/Screen-Size-definitions)
+Object coordinates shall be correlated to the screen size on which they were identified. Use screen size "ID" based on the standard [screen size definitions](https://github.com/pkebets/ai-p/wiki/Screen-Size-definitions)
 ### unified test object definition 
 ```
 driver.manage().window().maximize();
 screenTypeID = getScreenTypeID (driver.manage().window().getSize())); 
    //webdriver returns: (3840, 2160),
    //matching getScreenTypeID: "4KUHD"
-   //see https://github.com/pkebets/ai/wiki/Screen-Size-definitions
+   //see https://github.com/pkebets/ai-p/wiki/Screen-Size-definitions
 
    // introduce extended selenium and appium object locator by XY coordinates, 
    // which will be used to position cursor over the object.
